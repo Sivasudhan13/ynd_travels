@@ -215,6 +215,17 @@ export const DESTINATIONS_DATA = [
 
 export const FLEET_DATA = [
   {
+    id: 'mini',
+    category: 'Mini',
+    tagline: 'Compact & Economical City Rides',
+    description:
+      'Nimble, comfortable hatchback option ideal for solo travellers, couples, local Tiruppur errands, and quick point-to-point city commutes.',
+    highlights: ['Air-Conditioned Cabin', 'Easy City Maneuverability', 'Economical Fares'],
+    image:
+      'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1400&q=80',
+    imageAlt: 'Compact Mini hatchback vehicle for city travel',
+  },
+  {
     id: 'sedan',
     category: 'Sedan',
     tagline: 'Refined City & Intercity Comfort',
