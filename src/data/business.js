@@ -24,9 +24,10 @@ export const BUSINESS_INFO = {
   googleMapsUrl:
     'https://maps.google.com/?q=89/4f,+Valluvan+Thottam,+Nehru+street,+15+Velampalayam,+Tirupur+641652',
   socialLinks: [
-    // Add verified social media URLs when ready:
-    // { label: 'Instagram', href: 'https://instagram.com/...' },
-    // { label: 'Facebook', href: 'https://facebook.com/...' },
+    {
+      label: 'Instagram',
+      href: 'https://www.instagram.com/ynd_tours_travels?hvrq=Z2x6d3lmYjlhd2Yz',
+    },
   ],
 };
 

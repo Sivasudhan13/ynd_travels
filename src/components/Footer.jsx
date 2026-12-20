@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, MessageCircle, Mail, MapPin, ArrowUpRight } from 'lucide-react';
+import { Phone, MessageCircle, Mail, MapPin, ArrowUpRight, Instagram } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
 import YndLogo from './YndLogo';
 
@@ -86,6 +86,19 @@ export default function Footer() {
                   </a>
                 </div>
               </li>
+              {BUSINESS_INFO.socialLinks.map((social) => (
+                <li key={social.label}>
+                  <a
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2.5 hover:text-[#B69A68]"
+                  >
+                    <Instagram className="h-4 w-4 text-[#B69A68]" />
+                    <span>{social.label}</span>
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
