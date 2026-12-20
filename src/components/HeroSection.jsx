@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ChevronDown, Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
 import YndLogo from './YndLogo';
+import CometDial from './CometDial';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -87,6 +88,26 @@ export default function HeroSection() {
               alt="YnD Tours and Travels luxury touring SUV on clean white-ivory studio road"
               className="w-full h-auto max-h-[52vh] object-cover object-center block"
             />
+
+            {/* Interactive CometDial Speed Meter Widget */}
+            <div className="mt-3 sm:mt-0 sm:absolute sm:bottom-4 sm:right-4 flex flex-col items-center rounded-2xl border border-[#B69A68]/45 bg-white/92 p-3 shadow-lg backdrop-blur-md">
+              <CometDial
+                defaultValue={80}
+                min={0}
+                max={200}
+                step={5}
+                unit=" km/h"
+                label="Cruising Speed"
+                accent="#B69A68"
+                ink="#173D59"
+                size={136}
+                sweep={280}
+                thickness={5}
+              />
+              <span className="mt-1 text-[10px] font-bold uppercase tracking-[0.18em] text-[#173D59]/75">
+                Interactive Speed Meter
+              </span>
+            </div>
           </div>
         </div>
 
