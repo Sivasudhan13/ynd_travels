@@ -4,7 +4,13 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /images/
 
+User-agent: Googlebot-Video
+Allow: /video/
+
 User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 User-agent: *

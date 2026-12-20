@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { MapPin, Plane, Building2, Users, HelpCircle, ArrowRight, ChevronDown } from 'lucide-react';
+import { MapPin, Plane, Building2, Users, HelpCircle, ArrowRight, ChevronDown, Globe } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
+import { SEO_PAGES } from '../data/seoPages';
 
 const ROUTE_GROUPS = [
   {
@@ -87,7 +88,7 @@ const FAQS = [
   },
 ];
 
-export default function TiruppurSeoCoverageSection({ onSelectRoute }) {
+export default function TiruppurSeoCoverageSection({ onSelectRoute, onNavigatePage }) {
   const [openFaq, setOpenFaq] = useState(0);
 
   const handleRouteClick = (routeText) => {
@@ -164,6 +165,34 @@ export default function TiruppurSeoCoverageSection({ onSelectRoute }) {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Dedicated Service & Route Guide Links (Crawlable SEO Pages) */}
+        <div className="rounded-3xl border border-[#B69A68]/35 bg-[#F5F0E3]/45 p-6 sm:p-8 space-y-4">
+          <div className="flex items-center gap-2.5">
+            <Globe className="h-5 w-5 text-[#B69A68]" />
+            <h3 className="font-display text-2xl font-bold text-[#173D59]">
+              Dedicated Route &amp; Service Guides
+            </h3>
+          </div>
+          <div className="flex flex-wrap gap-2.5">
+            {SEO_PAGES.map((page) => (
+              <a
+                key={page.slug}
+                href={page.slug}
+                onClick={(e) => {
+                  if (onNavigatePage) {
+                    e.preventDefault();
+                    onNavigatePage(page.slug);
+                  }
+                }}
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#B69A68]/45 bg-white px-4 py-2 text-xs font-semibold text-[#173D59] transition-all hover:border-[#173D59] hover:bg-[#173D59] hover:text-white"
+              >
+                <span>{page.navLabel}</span>
+                <ArrowRight className="h-3 w-3 text-[#B69A68]" />
+              </a>
+            ))}
+          </div>
         </div>
 
         {/* Customer FAQs */}

@@ -10,16 +10,51 @@ import FleetSection from './components/FleetSection';
 import DestinationsSection from './components/DestinationsSection';
 import WhyChooseSection from './components/WhyChooseSection';
 import TiruppurSeoCoverageSection from './components/TiruppurSeoCoverageSection';
+import SeoLandingPage from './components/SeoLandingPage';
 import BookingSection from './components/BookingSection';
 import SunsetEndingSection from './components/SunsetEndingSection';
 import Footer from './components/Footer';
 import ScrollJourneyTracker from './components/ScrollJourneyTracker';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
+import { SEO_PAGES } from './data/seoPages';
 
 gsap.registerPlugin(ScrollTrigger);
 
+const DEFAULT_TITLE = 'YnD Travels Tiruppur | Local, Airport & Outstation Taxi Service';
+const DEFAULT_DESC =
+  'Book reliable local, Coimbatore Airport, and outstation taxis with YnD Travels in Tiruppur, Tamil Nadu. Clean Sedans, SUVs, MUVs & Tempo Travellers. Call +91 98439 96354.';
+
 export default function App() {
   const [bookingPrefill, setBookingPrefill] = useState(null);
+  const [currentPath, setCurrentPath] = useState(() => window.location.pathname);
+
+  const activeSeoPage = SEO_PAGES.find((p) => p.slug === currentPath) || null;
+
+  useEffect(() => {
+    const onPopState = () => setCurrentPath(window.location.pathname);
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  useEffect(() => {
+    const title = activeSeoPage ? activeSeoPage.title : DEFAULT_TITLE;
+    const desc = activeSeoPage ? activeSeoPage.description : DEFAULT_DESC;
+    const canonicalUrl = activeSeoPage
+      ? `https://www.yndtours.in${activeSeoPage.slug}`
+      : 'https://www.yndtours.in/';
+
+    document.title = title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', desc);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', canonicalUrl);
+  }, [activeSeoPage]);
+
+  const navigateTo = (slug) => {
+    window.history.pushState({}, '', slug);
+    setCurrentPath(slug);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   useEffect(() => {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -49,13 +84,29 @@ export default function App() {
     <div className="min-h-screen bg-white text-[#17191C]">
       <Navbar />
       <main>
-        <HeroSection />
-        <ScrollJourneyExperience />
-        <InteriorComfortSection />
-        <FleetSection onSelectVehicle={setBookingPrefill} />
-        <DestinationsSection onSelectDestination={setBookingPrefill} />
-        <WhyChooseSection />
-        <TiruppurSeoCoverageSection onSelectRoute={setBookingPrefill} />
+        {activeSeoPage ? (
+          <SeoLandingPage
+            page={activeSeoPage}
+            onBackHome={() => navigateTo('/')}
+            onBookRoute={(destination) => {
+              setBookingPrefill({ destination });
+              document.querySelector('#booking')?.scrollIntoView({ behavior: 'smooth' });
+            }}
+          />
+        ) : (
+          <>
+            <HeroSection />
+            <ScrollJourneyExperience />
+            <InteriorComfortSection />
+            <FleetSection onSelectVehicle={setBookingPrefill} />
+            <DestinationsSection onSelectDestination={setBookingPrefill} />
+            <WhyChooseSection />
+          </>
+        )}
+        <TiruppurSeoCoverageSection
+          onSelectRoute={setBookingPrefill}
+          onNavigatePage={navigateTo}
+        />
         <BookingSection prefill={bookingPrefill} />
         <SunsetEndingSection />
       </main>
