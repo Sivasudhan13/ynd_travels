@@ -4,6 +4,7 @@ import { BUSINESS_INFO, FLEET_DATA } from '../data/business';
 
 export default function BookingSection({ prefill = null }) {
   const [form, setForm] = useState({
+    tripType: 'One Way',
     name: '',
     phone: '',
     pickup: '',
@@ -52,12 +53,15 @@ export default function BookingSection({ prefill = null }) {
 
     const lines = [
       `Hello ${BUSINESS_INFO.brandName}, I would like to request a booking:`,
+      `• Trip Type: ${form.tripType}`,
       `• Customer Name: ${form.name.trim()}`,
       `• Phone Number: ${form.phone.trim()}`,
       `• Pickup Location: ${form.pickup.trim()}`,
       `• Destination: ${form.destination.trim()}`,
       `• Travel Date: ${form.travelDate}`,
-      form.returnDate ? `• Return Date: ${form.returnDate}` : null,
+      form.tripType === 'Round Trip' && form.returnDate
+        ? `• Return Date: ${form.returnDate}`
+        : null,
       `• Number of Passengers: ${form.passengers}`,
       `• Vehicle Preference: ${form.vehiclePreference}`,
       form.notes.trim() ? `• Additional Requirements: ${form.notes.trim()}` : null,
@@ -94,6 +98,35 @@ export default function BookingSection({ prefill = null }) {
           noValidate
           className="rounded-3xl border border-[#B69A68]/35 bg-white p-6 sm:p-10 shadow-[0_24px_60px_rgba(23,61,89,0.1)] space-y-6"
         >
+          {/* Trip Type Selector: One Way / Round Trip */}
+          <div>
+            <span className="block text-xs font-bold uppercase tracking-wider text-[#173D59] mb-2">
+              Trip Type *
+            </span>
+            <div className="inline-flex rounded-full border border-[#B69A68]/45 bg-[#F5F0E3]/60 p-1">
+              {['One Way', 'Round Trip'].map((type) => (
+                <button
+                  key={type}
+                  type="button"
+                  onClick={() =>
+                    setForm((prev) => ({
+                      ...prev,
+                      tripType: type,
+                      returnDate: type === 'One Way' ? '' : prev.returnDate,
+                    }))
+                  }
+                  className={`rounded-full px-5 py-2 text-xs sm:text-sm font-bold transition-all ${
+                    form.tripType === type
+                      ? 'bg-[#173D59] text-white shadow-sm'
+                      : 'text-[#173D59]/80 hover:text-[#173D59]'
+                  }`}
+                >
+                  {type}
+                </button>
+              ))}
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <div>
               <label
