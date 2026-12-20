@@ -22,7 +22,9 @@ export const BUSINESS_INFO = {
   address: '89/4f, Valluvan Thottam, Nehru Street, 15 Velampalayam, Tirupur - 641652',
   serviceArea: 'Tiruppur, Coimbatore, Erode & Tamil Nadu',
   googleMapsUrl:
-    'https://maps.google.com/?q=89/4f,+Valluvan+Thottam,+Nehru+street,+15+Velampalayam,+Tirupur+641652',
+    'https://maps.google.com/?q=89/4f,+Valluvan+Thottam,+Nehru+Street,+15+Velampalayam,+Tirupur+-+641652',
+  privacyPolicyUrl: 'https://sites.google.com/view/privacypolicys-ynd/home',
+  termsConditionsUrl: 'https://sites.google.com/view/termsconditions-ynd/home',
   socialLinks: [
     {
       label: 'Instagram',
@@ -228,13 +230,12 @@ export const FLEET_DATA = [
   {
     id: 'sedan',
     category: 'Sedan',
-    tagline: 'Refined City & Intercity Comfort',
+    tagline: '2026 Maruti Suzuki Dzire Tour S • City & Intercity Comfort',
     description:
-      'Ideal for couples, solo executives, and small families seeking quiet cabin comfort, smooth suspension, and generous boot space for airport or highway travel.',
+      'Featuring our 2026 Maruti Suzuki Dzire Tour S — ideal for couples, solo executives, and small families seeking quiet cabin comfort, smooth suspension, and generous boot space.',
     highlights: ['Air-Conditioned Cabin', 'Smooth Highway Ride', 'Luggage Boot Space'],
-    image:
-      'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1400&q=80',
-    imageAlt: 'Executive sedan category vehicle on scenic road',
+    image: '/images/dzire/dzire-2026-studio.jpg',
+    imageAlt: '2026 Maruti Suzuki Dzire Tour S sedan in clean studio',
   },
   {
     id: 'suv',
@@ -313,6 +314,12 @@ export const WHY_CHOOSE_ITEMS = [
     description:
       'We focus on the road and logistics so you can savour every view and moment with your companions.',
   },
+  {
+    id: 'transparent-booking',
+    title: 'Transparent & Direct Booking',
+    description:
+      'Clear distance and waiting-time fares, after 200 km free toll charge, and direct WhatsApp or phone coordination with zero broker fees.',
+  },
 ];
 
 export const TRAVEL_EXPERIENCE_CARDS = [
@@ -364,6 +371,7 @@ export const INTERIOR_COMFORT_CALLOUTS = [
   { id: 'ac', label: 'Air Conditioning', detail: 'Dedicated cabin cooling vents for every row', x: '52%', y: '34%' },
   { id: 'hygiene', label: 'Clean & Hygienic Interiors', detail: 'Sanitized cabin surfaces prepared before every trip', x: '34%', y: '40%' },
   { id: 'luggage', label: 'Spacious Luggage Storage', detail: 'Deep rear bay built for suitcases and family bags', x: '76%', y: '48%' },
+  { id: 'sos', label: 'SOS Safety Feature', detail: 'In-cabin SOS emergency alert & live trip sharing for families and women travellers', x: '42%', y: '48%' },
   { id: 'comfort', label: 'Passenger Comfort', detail: 'Quiet suspension tuned for smooth hill & city rides', x: '64%', y: '62%' },
   { id: 'driving', label: 'Professional Driving Experience', detail: 'Trained chauffeurs focused on calm, steady pacing', x: '20%', y: '42%' },
 ];

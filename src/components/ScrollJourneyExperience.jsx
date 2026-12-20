@@ -59,7 +59,7 @@ export default function ScrollJourneyExperience() {
         >
           <div className="relative overflow-hidden rounded-2xl bg-[#17191C] aspect-video">
             <video
-              src="/video/video_no_watermark.mp4"
+              src="/video/video2_no_watermark.mp4"
               poster="/images/journey/scene-1-mountain.jpg"
               autoPlay
               loop

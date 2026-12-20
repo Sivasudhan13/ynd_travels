@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ChevronDown, Phone } from 'lucide-react';
@@ -14,6 +14,41 @@ export default function HeroSection() {
   const titleRef = useRef(null);
   const carRef = useRef(null);
   const roadRef = useRef(null);
+
+  const [dialSpeed, setDialSpeed] = useState(0);
+  const [userInteracting, setUserInteracting] = useState(false);
+
+  // Automatic realistic automotive acceleration cycle
+  useEffect(() => {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) {
+      setDialSpeed(85);
+      return;
+    }
+
+    const waypoints = [35, 78, 125, 175, 110, 60, 148, 92];
+    let stepIndex = 0;
+
+    const startTimer = setTimeout(() => {
+      setDialSpeed(waypoints[0]);
+    }, 350);
+
+    const interval = setInterval(() => {
+      if (userInteracting) return;
+      stepIndex = (stepIndex + 1) % waypoints.length;
+      setDialSpeed(waypoints[stepIndex]);
+    }, 1700);
+
+    return () => {
+      clearTimeout(startTimer);
+      clearInterval(interval);
+    };
+  }, [userInteracting]);
+
+  const speedColor =
+    dialSpeed < 80 ? '#16A34A' : dialSpeed < 140 ? '#EA580C' : '#DC2626';
+  const speedZoneLabel =
+    dialSpeed < 80 ? 'Eco City' : dialSpeed < 140 ? 'Highway Cruise' : 'Sport Peak';
 
   useEffect(() => {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -72,10 +107,6 @@ export default function HeroSection() {
             Don&apos;t just visit our website — experience the journey from highway horizons to
             refined cabin comfort.
           </p>
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#B69A68] bg-[#F5F0E3] px-4 py-1.5 text-xs sm:text-sm font-bold text-[#173D59] shadow-sm">
-            <span className="h-2 w-2 rounded-full bg-[#B69A68]" />
-            After 200 km Free Toll Charge
-          </div>
         </div>
       </div>
 
@@ -84,29 +115,46 @@ export default function HeroSection() {
         <div ref={carRef} className="relative mx-auto w-full">
           <div className="relative overflow-hidden rounded-3xl border border-[#B69A68]/30 bg-white shadow-[0_30px_80px_rgba(23,61,89,0.14)]">
             <img
-              src="/images/suv/suv-studio-entry.jpg"
-              alt="YnD Tours and Travels luxury touring SUV on clean white-ivory studio road"
+              src="/images/dzire/dzire-2026-studio.jpg"
+              alt="YnD Tours and Travels 2026 Maruti Suzuki Dzire Tour S on clean white-ivory studio road"
               className="w-full h-auto max-h-[52vh] object-cover object-center block"
             />
 
-            {/* Interactive CometDial Speed Meter Widget */}
-            <div className="mt-3 sm:mt-0 sm:absolute sm:bottom-4 sm:right-4 flex flex-col items-center rounded-2xl border border-[#B69A68]/45 bg-white/92 p-3 shadow-lg backdrop-blur-md">
+            {/* Big Interactive Auto-Animating CometDial Speed Meter (Transparent Background) */}
+            <div
+              onPointerDown={() => setUserInteracting(true)}
+              onPointerUp={() => setTimeout(() => setUserInteracting(false), 3000)}
+              className="mt-4 sm:mt-0 sm:absolute sm:bottom-3 sm:right-4 flex flex-col items-center bg-transparent"
+            >
               <CometDial
-                defaultValue={80}
+                value={dialSpeed}
                 min={0}
                 max={200}
-                step={5}
+                step={1}
                 unit=" km/h"
                 label="Cruising Speed"
-                accent="#B69A68"
+                accent={speedColor}
                 ink="#173D59"
-                size={136}
+                size={210}
                 sweep={280}
-                thickness={5}
+                thickness={7}
+                speed={45}
+                tapBounce={0.22}
+                flickBounce={0.14}
+                cometReach={220}
+                cometWidth={14}
+                className="drop-shadow-[0_2px_10px_rgba(255,255,255,0.85)]"
+                onChange={(val) => setDialSpeed(val)}
               />
-              <span className="mt-1 text-[10px] font-bold uppercase tracking-[0.18em] text-[#173D59]/75">
-                Interactive Speed Meter
-              </span>
+              <div className="-mt-2 flex items-center gap-2">
+                <span
+                  className="h-2.5 w-2.5 rounded-full transition-colors duration-300"
+                  style={{ backgroundColor: speedColor }}
+                />
+                <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#173D59]">
+                  {speedZoneLabel}
+                </span>
+              </div>
             </div>
           </div>
         </div>

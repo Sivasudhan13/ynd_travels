@@ -4,6 +4,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
+import AgentRelaySection from './components/AgentRelaySection';
 import ScrollJourneyExperience from './components/ScrollJourneyExperience';
 import InteriorComfortSection from './components/InteriorComfortSection';
 import FleetSection from './components/FleetSection';
@@ -103,6 +104,7 @@ export default function App() {
         ) : (
           <>
             <HeroSection />
+            <AgentRelaySection />
             <DestinationsSection onSelectDestination={setBookingPrefill} />
             <TiruppurSeoCoverageSection
               onSelectRoute={setBookingPrefill}

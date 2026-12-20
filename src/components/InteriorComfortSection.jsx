@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { ShieldCheck } from 'lucide-react';
-import { INTERIOR_COMFORT_CALLOUTS } from '../data/business';
+import { ShieldCheck, ShieldAlert } from 'lucide-react';
+import { BUSINESS_INFO, INTERIOR_COMFORT_CALLOUTS } from '../data/business';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -77,7 +77,7 @@ export default function InteriorComfortSection() {
               Inside The Vehicle
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#173D59]">
-              YOUR COMFORT IS OUR <span className="text-[#B69A68]">JOURNEY.</span>
+              WHERE JOURNEYS BECOME <span className="text-[#B69A68]">STORIES.</span>
             </h2>
             <p className="text-xs sm:text-base text-[#17191C]/70">
               Relax, enjoy the ride and let us take care of the journey.
@@ -99,30 +99,43 @@ export default function InteriorComfortSection() {
         <div className="relative my-auto h-[55vh] sm:h-[60vh] w-full overflow-hidden rounded-3xl border border-[#B69A68]/40 bg-[#F5F0E3] shadow-[0_26px_70px_rgba(23,61,89,0.14)]">
           {/* Exterior Approach */}
           <img
-            src="/images/suv/suv-studio-entry.jpg"
-            alt="Luxury SUV exterior approach"
+            src="/images/dzire/dzire-2026-studio.jpg"
+            alt="2026 Maruti Suzuki Dzire Tour S exterior approach"
             style={{ opacity: exteriorOpacity, transform: `scale(${exteriorScale.toFixed(3)})` }}
             className="absolute inset-0 h-full w-full object-cover will-change-transform"
           />
 
           {/* Door Opening Transition */}
           <img
-            src="/images/suv/suv-door-open.jpg"
-            alt="Luxury SUV door opening into cabin"
+            src="/images/dzire/dzire-2026-door.jpg"
+            alt="2026 Maruti Suzuki Dzire Tour S door opening into cabin"
             style={{ opacity: doorOpacity, transform: `scale(${doorScale.toFixed(3)})` }}
             className="absolute inset-0 h-full w-full object-cover will-change-transform"
           />
 
           {/* Interior Cabin Pan */}
           <img
-            src="/images/suv/suv-interior-cabin.jpg"
-            alt="Luxury SUV interior seating, legroom, air conditioning, and luggage space"
+            src="/images/dzire/dzire-2026-interior.jpg"
+            alt="2026 Maruti Suzuki Dzire Tour S interior seating, legroom, and luggage space"
             style={{
               opacity: interiorOpacity,
               transform: `scale(${interiorScale.toFixed(3)}) translate3d(${interiorPanX.toFixed(2)}%, 0, 0)`,
             }}
             className="absolute inset-0 h-full w-full object-cover will-change-transform"
           />
+
+          {/* Interactive SOS Safety Button on Car */}
+          <a
+            href={BUSINESS_INFO.phoneHref}
+            title="24/7 Emergency SOS Support"
+            className="absolute top-4 right-4 z-20 inline-flex items-center gap-2 rounded-full border border-red-500/70 bg-white/95 px-4 py-2 text-xs font-bold text-[#173D59] shadow-lg backdrop-blur-md transition-transform hover:scale-105"
+          >
+            <span className="relative flex h-5 w-5 items-center justify-center rounded-full bg-red-600 text-white">
+              <span className="absolute inset-0 rounded-full bg-red-500 animate-ping opacity-60" />
+              <ShieldAlert className="relative h-3 w-3" />
+            </span>
+            <span>SOS Emergency Button</span>
+          </a>
 
           {/* Gold-Highlighted Callout Marker & Floating Card */}
           {activeCallout && (

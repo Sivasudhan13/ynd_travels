@@ -103,8 +103,37 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#17191C]/55">
+        <div className="pt-8 flex flex-col sm:flex-row flex-wrap items-center justify-between gap-4 text-xs text-[#17191C]/55">
           <p>&copy; {currentYear} {BUSINESS_INFO.brandName}. All rights reserved.</p>
+          <div className="flex items-center gap-4">
+            <a
+              href={BUSINESS_INFO.privacyPolicyUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#173D59] underline underline-offset-2"
+            >
+              Privacy Policy
+            </a>
+            <a
+              href={BUSINESS_INFO.termsConditionsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#173D59] underline underline-offset-2"
+            >
+              Terms &amp; Conditions
+            </a>
+          </div>
+          <p>
+            Application developed by{' '}
+            <a
+              href="https://inmy.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#173D59] hover:text-[#B69A68] underline underline-offset-2"
+            >
+              InMy
+            </a>
+          </p>
           <p>EVERY MILE. EVERY MEMORY. EVERY JOURNEY.</p>
         </div>
       </div>

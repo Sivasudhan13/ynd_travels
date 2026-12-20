@@ -222,6 +222,35 @@ export default function ContactSection() {
             </form>
           </div>
         </div>
+
+        {/* Embedded Google Maps Location */}
+        <div className="mt-12 overflow-hidden rounded-3xl border border-[#B69A68]/40 bg-[#17191C]/40 p-2 sm:p-3 shadow-xl space-y-2">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-3 py-2 text-xs text-[#F5F0E3]/85">
+            <span className="inline-flex items-center gap-2 font-medium">
+              <MapPin className="h-4 w-4 shrink-0 text-[#B69A68]" />
+              <span>89/4f, Valluvan Thottam, Nehru Street, 15 Velampalayam, Tirupur - 641652</span>
+            </span>
+            <a
+              href={BUSINESS_INFO.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-semibold text-[#B69A68] hover:underline shrink-0"
+            >
+              Open in Google Maps
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+          </div>
+          <div className="overflow-hidden rounded-2xl h-72 sm:h-96 w-full bg-[#0f293c]">
+            <iframe
+              title="YnD Travels — 89/4f, Valluvan Thottam, Nehru Street, 15 Velampalayam, Tirupur - 641652"
+              src="https://maps.google.com/maps?q=89%2F4f%2C%20Valluvan%20Thottam%2C%20Nehru%20Street%2C%2015%20Velampalayam%2C%20Tirupur%20-%20641652&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              className="h-full w-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+        </div>
       </div>
     </section>
   );

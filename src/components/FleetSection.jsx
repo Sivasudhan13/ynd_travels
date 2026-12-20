@@ -100,7 +100,7 @@ export default function FleetSection({ onSelectVehicle }) {
               >
                 <div className="relative overflow-hidden rounded-2xl aspect-[16/10] bg-[#F5F0E3]">
                   <img
-                    src={showInteriorPreview ? '/images/suv/suv-interior-cabin.jpg' : activeFleet.image}
+                    src={showInteriorPreview ? '/images/dzire/dzire-2026-interior.jpg' : activeFleet.image}
                     alt={showInteriorPreview ? `${activeFleet.category} interior cabin view` : activeFleet.imageAlt}
                     loading="lazy"
                     className="h-full w-full object-cover"
