@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ChevronDown, Phone } from 'lucide-react';
+import { BUSINESS_INFO } from '../data/business';
 import YndLogo from './YndLogo';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -101,11 +102,7 @@ export default function HeroSection() {
       <div className="relative z-10 flex flex-col items-center gap-3">
         <div className="flex flex-wrap items-center justify-center gap-3">
           <a
-            href="#contact"
-            onClick={(e) => {
-              e.preventDefault();
-              document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
-            }}
+            href={BUSINESS_INFO.phoneHref}
             className="inline-flex items-center gap-2 rounded-full bg-[#173D59] px-7 py-3 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#1f4f73]"
           >
             <Phone className="h-4 w-4 text-[#B69A68]" />
