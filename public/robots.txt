@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yndtravels.com/sitemap.xml
+Sitemap: https://www.yndtours.in/sitemap.xml

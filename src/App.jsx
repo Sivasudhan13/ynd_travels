@@ -9,6 +9,7 @@ import InteriorComfortSection from './components/InteriorComfortSection';
 import FleetSection from './components/FleetSection';
 import DestinationsSection from './components/DestinationsSection';
 import WhyChooseSection from './components/WhyChooseSection';
+import TiruppurSeoCoverageSection from './components/TiruppurSeoCoverageSection';
 import BookingSection from './components/BookingSection';
 import SunsetEndingSection from './components/SunsetEndingSection';
 import Footer from './components/Footer';
@@ -54,6 +55,7 @@ export default function App() {
         <FleetSection onSelectVehicle={setBookingPrefill} />
         <DestinationsSection onSelectDestination={setBookingPrefill} />
         <WhyChooseSection />
+        <TiruppurSeoCoverageSection onSelectRoute={setBookingPrefill} />
         <BookingSection prefill={bookingPrefill} />
         <SunsetEndingSection />
       </main>

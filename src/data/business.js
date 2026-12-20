@@ -14,14 +14,15 @@ export const BUSINESS_INFO = {
   aboutHeadline: "More Than Just Travel. It's an Experience.",
   description:
     'YND Tours and Travels is dedicated to comfortable journeys, memorable experiences, and reliable travel arrangements for every mile.',
-  // Replace with verified business contact details:
-  phoneDisplay: '+91 [PHONE_NUMBER]',
-  phoneHref: 'tel:+910000000000',
-  whatsappNumber: '910000000000', // Digits only with country code, e.g. 919876543210
+  // Verified business contact details:
+  phoneDisplay: '+91 98439 96354',
+  phoneHref: 'tel:+919843996354',
+  whatsappNumber: '919843996354',
   email: 'contact@yndtravels.com',
-  address: '[VERIFIED BUSINESS ADDRESS, CITY, STATE]',
-  serviceArea: 'Local, Outstation & Holiday Destinations',
-  googleMapsUrl: 'https://maps.google.com/?q=YND+Tours+and+Travels',
+  address: '89/4f, Valluvan Thottam, Nehru Street, 15 Velampalayam, Tirupur - 641652',
+  serviceArea: 'Tiruppur, Coimbatore, Erode & Tamil Nadu',
+  googleMapsUrl:
+    'https://maps.google.com/?q=89/4f,+Valluvan+Thottam,+Nehru+street,+15+Velampalayam,+Tirupur+641652',
   socialLinks: [
     // Add verified social media URLs when ready:
     // { label: 'Instagram', href: 'https://instagram.com/...' },

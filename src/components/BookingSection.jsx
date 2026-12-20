@@ -287,6 +287,12 @@ export default function BookingSection({ prefill = null }) {
             </div>
           )}
 
+          <div className="rounded-xl border border-[#B69A68]/35 bg-[#F5F0E3]/65 px-4 py-3 text-xs text-[#173D59] leading-relaxed">
+            <strong>Transparent Fare Policy:</strong> Fares depend on total distance, vehicle
+            category, and waiting time. Applicable highway tolls, parking fees, and inter-state
+            permit charges may be additional and are confirmed clearly before dispatch.
+          </div>
+
           <button
             type="submit"
             className="w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-[#B69A68] px-8 py-4 text-sm sm:text-base font-extrabold tracking-wide text-[#17191C] shadow-[0_12px_30px_rgba(182,154,104,0.35)] transition-all hover:bg-[#c8ae7d]"
