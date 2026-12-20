@@ -1,9 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+>
   <url>
     <loc>https://www.yndtours.in/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://www.yndtours.in/images/suv/suv-studio-entry.jpg</image:loc>
+      <image:title>YnD Travels Luxury Touring SUV — Tiruppur Taxi Service</image:title>
+      <image:caption>Executive SUV available for local, Coimbatore Airport, and outstation taxi bookings from Tiruppur, Tamil Nadu.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://www.yndtours.in/images/suv/suv-interior-cabin.jpg</image:loc>
+      <image:title>YnD Travels Comfortable Passenger Cabin &amp; Luggage Space</image:title>
+      <image:caption>Clean, air-conditioned passenger seating, spacious legroom, and luggage storage for family and corporate trips.</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://www.yndtours.in/images/journey/scene-1-mountain.jpg</image:loc>
+      <image:title>Outstation Hill Station Travel from Tiruppur — Ooty, Munnar &amp; Kodaikanal</image:title>
+      <image:caption>Scenic mountain highway travel arranged by YnD Travels across Tamil Nadu and Kerala.</image:caption>
+    </image:image>
+
+    <video:video>
+      <video:thumbnail_loc>https://www.yndtours.in/images/journey/scene-1-mountain.jpg</video:thumbnail_loc>
+      <video:title>YnD Travels Tiruppur — Local, Airport &amp; Outstation Journey Experience</video:title>
+      <video:description>Explore comfortable local rides, Coimbatore Airport transfers, and scenic outstation family tours with YnD Travels in Tiruppur, Tamil Nadu.</video:description>
+      <video:content_loc>https://www.yndtours.in/video/video_no_watermark.mp4</video:content_loc>
+    </video:video>
   </url>
 </urlset>
