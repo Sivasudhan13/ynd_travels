@@ -70,6 +70,10 @@ export default function HeroSection() {
             Don&apos;t just visit our website — experience the journey from highway horizons to
             refined cabin comfort.
           </p>
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#B69A68] bg-[#F5F0E3] px-4 py-1.5 text-xs sm:text-sm font-bold text-[#173D59] shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-[#B69A68]" />
+            After 200 km Free Toll Charge
+          </div>
         </div>
       </div>
 

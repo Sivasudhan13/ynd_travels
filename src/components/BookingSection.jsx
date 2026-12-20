@@ -322,8 +322,9 @@ export default function BookingSection({ prefill = null }) {
 
           <div className="rounded-xl border border-[#B69A68]/35 bg-[#F5F0E3]/65 px-4 py-3 text-xs text-[#173D59] leading-relaxed">
             <strong>Transparent Fare Policy:</strong> Fares depend on total distance, vehicle
-            category, and waiting time. Applicable highway tolls, parking fees, and inter-state
-            permit charges may be additional and are confirmed clearly before dispatch.
+            category, and waiting time. <strong>After 200 km free toll charge</strong>; applicable
+            parking fees and inter-state permit charges may be additional and are confirmed clearly
+            before dispatch.
           </div>
 
           <button
