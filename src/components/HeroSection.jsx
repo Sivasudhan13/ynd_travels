@@ -59,9 +59,7 @@ export default function HeroSection() {
       {/* Top Brand & Headline */}
       <div className="relative z-10 mx-auto max-w-5xl text-center space-y-5 mt-2 sm:mt-4">
         <div ref={logoRef} className="inline-flex justify-center">
-          <div className="rounded-2xl border border-[#B69A68]/40 bg-white/90 px-5 py-2.5 shadow-sm">
-            <YndLogo variant="dark" showSubtitle />
-          </div>
+          <YndLogo size="lg" className="shadow-md" />
         </div>
 
         <div ref={titleRef} className="space-y-3">

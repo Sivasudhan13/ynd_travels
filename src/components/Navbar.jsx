@@ -43,7 +43,7 @@ export default function Navbar() {
           className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69A68] rounded-lg"
           aria-label="YnD Tours and Travels Home"
         >
-          <YndLogo variant="dark" showSubtitle={false} />
+          <YndLogo size="sm" />
         </a>
 
         <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-7">

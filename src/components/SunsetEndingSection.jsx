@@ -74,7 +74,7 @@ export default function SunsetEndingSection() {
         {/* Final Brand Reveal */}
         <div ref={contentRef} className="text-center max-w-3xl mx-auto space-y-6">
           <div className="inline-flex justify-center">
-            <YndLogo variant="dark" showSubtitle />
+            <YndLogo size="lg" className="shadow-md" />
           </div>
 
           <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#173D59] leading-[1.08]">

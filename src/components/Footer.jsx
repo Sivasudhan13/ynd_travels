@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#B69A68]/25">
           <div className="lg:col-span-4 space-y-4">
-            <YndLogo variant="dark" showSubtitle />
+            <YndLogo size="md" />
             <p className="text-sm text-[#17191C]/70 leading-relaxed max-w-sm">
               {BUSINESS_INFO.description}
             </p>
