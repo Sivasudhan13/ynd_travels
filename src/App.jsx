@@ -12,6 +12,7 @@ import WhyChooseSection from './components/WhyChooseSection';
 import TiruppurSeoCoverageSection from './components/TiruppurSeoCoverageSection';
 import SeoLandingPage from './components/SeoLandingPage';
 import BookingSection from './components/BookingSection';
+import ContactSection from './components/ContactSection';
 import SunsetEndingSection from './components/SunsetEndingSection';
 import Footer from './components/Footer';
 import ScrollJourneyTracker from './components/ScrollJourneyTracker';
@@ -85,29 +86,36 @@ export default function App() {
       <Navbar />
       <main>
         {activeSeoPage ? (
-          <SeoLandingPage
-            page={activeSeoPage}
-            onBackHome={() => navigateTo('/')}
-            onBookRoute={(destination) => {
-              setBookingPrefill({ destination });
-              document.querySelector('#booking')?.scrollIntoView({ behavior: 'smooth' });
-            }}
-          />
+          <>
+            <SeoLandingPage
+              page={activeSeoPage}
+              onBackHome={() => navigateTo('/')}
+              onBookRoute={(destination) => {
+                setBookingPrefill({ destination });
+                document.querySelector('#booking')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            />
+            <TiruppurSeoCoverageSection
+              onSelectRoute={setBookingPrefill}
+              onNavigatePage={navigateTo}
+            />
+          </>
         ) : (
           <>
             <HeroSection />
+            <DestinationsSection onSelectDestination={setBookingPrefill} />
+            <TiruppurSeoCoverageSection
+              onSelectRoute={setBookingPrefill}
+              onNavigatePage={navigateTo}
+            />
             <ScrollJourneyExperience />
             <InteriorComfortSection />
             <FleetSection onSelectVehicle={setBookingPrefill} />
-            <DestinationsSection onSelectDestination={setBookingPrefill} />
             <WhyChooseSection />
           </>
         )}
-        <TiruppurSeoCoverageSection
-          onSelectRoute={setBookingPrefill}
-          onNavigatePage={navigateTo}
-        />
         <BookingSection prefill={bookingPrefill} />
+        <ContactSection />
         <SunsetEndingSection />
       </main>
       <Footer />
