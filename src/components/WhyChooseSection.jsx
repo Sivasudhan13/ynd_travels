@@ -1,46 +1,29 @@
-import React, { useEffect, useRef } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Armchair, ShieldCheck, UserCheck, Compass, Sparkles, BadgeIndianRupee, CheckCircle2, ArrowUpRight } from 'lucide-react';
-import { WHY_CHOOSE_ITEMS } from '../data/business';
-
-gsap.registerPlugin(ScrollTrigger);
+import React from 'react';
+import { motion } from 'framer-motion';
+import {
+  Armchair,
+  ShieldCheck,
+  UserCheck,
+  Compass,
+  Sparkles,
+  BadgeIndianRupee,
+  CheckCircle2,
+  ArrowUpRight,
+  Phone,
+  ArrowRight,
+} from 'lucide-react';
+import { BUSINESS_INFO, WHY_CHOOSE_ITEMS } from '../data/business';
 
 const ICONS = [Armchair, ShieldCheck, UserCheck, Compass, Sparkles, BadgeIndianRupee];
 
 export default function WhyChooseSection() {
-  const sectionRef = useRef(null);
-
-  useEffect(() => {
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) return;
-
-    const ctx = gsap.context(() => {
-      gsap.from('.why-card', {
-        y: 26,
-        opacity: 0,
-        duration: 0.7,
-        stagger: 0.08,
-        ease: 'power3.out',
-        scrollTrigger: {
-          trigger: '.why-grid',
-          start: 'top 80%',
-          once: true,
-        },
-      });
-    }, sectionRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
     <section
       id="why-us"
-      ref={sectionRef}
-      className="bg-white py-24 sm:py-32 text-[#17191C] border-t border-[#B69A68]/20"
+      className="bg-white py-20 sm:py-28 text-[#17191C] border-t border-[#B69A68]/20"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="max-w-3xl space-y-3 mb-14">
+        <div className="max-w-3xl space-y-3 mb-10">
           <span className="inline-block rounded-full border border-[#B69A68]/50 bg-[#F5F0E3] px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#173D59]">
             Why Travel With YnD?
           </span>
@@ -53,7 +36,7 @@ export default function WhyChooseSection() {
         </div>
 
         {/* Editorial Highlight & InMy Digital Experience Block */}
-        <div className="mb-12 grid grid-cols-1 lg:grid-cols-12 gap-6 rounded-3xl border border-[#B69A68]/35 bg-[#F5F0E3]/60 p-6 sm:p-8">
+        <div className="mb-10 grid grid-cols-1 lg:grid-cols-12 gap-6 rounded-3xl border border-[#B69A68]/35 bg-[#F5F0E3]/60 p-6 sm:p-8">
           <div className="lg:col-span-7 space-y-3">
             <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#173D59]">
               Reliable Road Travel Across Tiruppur &amp; South India
@@ -111,13 +94,18 @@ export default function WhyChooseSection() {
           </div>
         </div>
 
-        <div className="why-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* 6 Standard Cards (Always Visible with Smooth Motion Reveal) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {WHY_CHOOSE_ITEMS.map((item, idx) => {
             const Icon = ICONS[idx % ICONS.length];
             return (
-              <div
+              <motion.div
                 key={item.id}
-                className="why-card rounded-3xl border border-[#B69A68]/30 bg-[#F5F0E3]/55 p-7 transition-all duration-300 hover:border-[#B69A68] hover:bg-[#F5F0E3] hover:shadow-[0_18px_45px_rgba(23,61,89,0.08)]"
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.1 }}
+                transition={{ duration: 0.45, delay: idx * 0.05 }}
+                className="rounded-3xl border border-[#B69A68]/30 bg-[#F5F0E3]/55 p-7 transition-all duration-300 hover:border-[#B69A68] hover:bg-[#F5F0E3] hover:shadow-[0_18px_45px_rgba(23,61,89,0.08)]"
               >
                 <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-[#B69A68]/45 bg-white text-[#B69A68] shadow-sm mb-5">
                   <Icon className="h-5 w-5" />
@@ -126,9 +114,44 @@ export default function WhyChooseSection() {
                 <p className="mt-2.5 text-sm text-[#17191C]/75 leading-relaxed">
                   {item.description}
                 </p>
-              </div>
+              </motion.div>
             );
           })}
+        </div>
+
+        {/* Bottom Readiness & Quick Action Strip */}
+        <div className="mt-10 flex flex-col md:flex-row md:items-center justify-between gap-5 rounded-3xl border border-[#B69A68]/40 bg-[#173D59] p-6 sm:p-8 text-white shadow-md">
+          <div className="space-y-1">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#B69A68]">
+              Ready When You Are
+            </p>
+            <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
+              Need a Cab in Tiruppur or Outstation Right Now?
+            </h3>
+            <p className="text-xs sm:text-sm text-[#F5F0E3]/80">
+              Speak directly with YnD Travels for Mini, Sedan, SUV, MUV, or Tempo Traveller trips.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <a
+              href={BUSINESS_INFO.phoneHref}
+              className="inline-flex items-center gap-2 rounded-full bg-[#B69A68] px-6 py-3 text-sm font-bold text-[#17191C] hover:bg-[#c8ae7d]"
+            >
+              <Phone className="h-4 w-4" />
+              Call {BUSINESS_INFO.phoneDisplay}
+            </a>
+            <a
+              href="#booking"
+              onClick={(e) => {
+                e.preventDefault();
+                document.querySelector('#booking')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+              className="inline-flex items-center gap-2 rounded-full border border-[#F5F0E3]/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20"
+            >
+              Book Online
+              <ArrowRight className="h-4 w-4 text-[#B69A68]" />
+            </a>
+          </div>
         </div>
       </div>
     </section>

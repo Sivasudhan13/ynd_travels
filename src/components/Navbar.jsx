@@ -5,9 +5,8 @@ import YndLogo from './YndLogo';
 const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'Journey', href: '#journey' },
-  { label: 'Comfort', href: '#comfort' },
-  { label: 'Fleet', href: '#fleet' },
   { label: 'Destinations', href: '#destinations' },
+  { label: 'Customer Support', href: '#customer-support' },
   { label: 'Booking', href: '#booking' },
 ];
 

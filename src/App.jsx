@@ -10,6 +10,7 @@ import InteriorComfortSection from './components/InteriorComfortSection';
 import FleetSection from './components/FleetSection';
 import DestinationsSection from './components/DestinationsSection';
 import WhyChooseSection from './components/WhyChooseSection';
+import CustomerSupportSection from './components/CustomerSupportSection';
 import TiruppurSeoCoverageSection from './components/TiruppurSeoCoverageSection';
 import SeoLandingPage from './components/SeoLandingPage';
 import BookingSection from './components/BookingSection';
@@ -117,6 +118,7 @@ export default function App() {
           </>
         )}
         <BookingSection prefill={bookingPrefill} />
+        <CustomerSupportSection />
         <ContactSection />
         <SunsetEndingSection />
       </main>
