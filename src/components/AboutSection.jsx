@@ -82,7 +82,7 @@ export default function AboutSection() {
               />
               <div className="absolute bottom-6 left-6 right-6 rounded-2xl border border-[#B69A68]/40 bg-[#17191C]/80 p-5 text-white backdrop-blur-md">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#B69A68]">
-                  Ynd Tours and Travels
+                  YnD Tours and Travels
                 </p>
                 <p className="mt-1 font-display text-xl font-semibold text-[#F5F0E3]">
                   Crafted for Comfort, Guided With Care.
@@ -95,7 +95,7 @@ export default function AboutSection() {
           <div className="lg:col-span-6 space-y-7">
             <div className="about-reveal space-y-3">
               <span className="inline-block rounded-full border border-[#B69A68]/50 bg-white/70 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#173D59]">
-                About Ynd Tours and Travels
+                About YnD Tours and Travels
               </span>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-bold tracking-tight text-[#173D59] leading-[1.08]">
                 {BUSINESS_INFO.aboutHeadline}
@@ -103,7 +103,7 @@ export default function AboutSection() {
             </div>
 
             <p className="about-reveal text-base sm:text-lg text-[#17191C]/80 leading-relaxed">
-              At <strong className="text-[#173D59]">Ynd Tours and Travels</strong>, we believe the
+              At <strong className="text-[#173D59]">YnD Tours and Travels</strong>, we believe the
               road to your destination should be just as memorable as the arrival. Every journey is
               arranged around unhurried comfort, spotless vehicles, and dependable scheduling.
             </p>

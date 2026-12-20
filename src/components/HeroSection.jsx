@@ -81,7 +81,7 @@ export default function HeroSection() {
           <div className="relative overflow-hidden rounded-3xl border border-[#B69A68]/30 bg-white shadow-[0_30px_80px_rgba(23,61,89,0.14)]">
             <img
               src="/images/suv/suv-studio-entry.jpg"
-              alt="Ynd Tours and Travels luxury touring SUV on clean white-ivory studio road"
+              alt="YnD Tours and Travels luxury touring SUV on clean white-ivory studio road"
               className="w-full h-auto max-h-[52vh] object-cover object-center block"
             />
           </div>

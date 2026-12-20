@@ -71,7 +71,7 @@ const SPECIALIZED_PILLARS = [
 
 const FAQS = [
   {
-    q: 'How do I book a local or outstation taxi with Ynd Travels in Tiruppur?',
+    q: 'How do I book a local or outstation taxi with YnD Travels in Tiruppur?',
     a: `You can book directly with zero broker middlemen by calling ${BUSINESS_INFO.phoneDisplay} or sending your pickup, destination, and travel date via our WhatsApp booking form.`,
   },
   {
@@ -115,7 +115,7 @@ export default function TiruppurSeoCoverageSection({ onSelectRoute, onNavigatePa
             LOCAL, AIRPORT &amp; <span className="text-[#B69A68]">OUTSTATION</span> ROUTES.
           </h2>
           <p className="text-sm sm:text-base text-[#17191C]/75 leading-relaxed">
-            Based at 15 Velampalayam, Tiruppur, Ynd Travels serves doorstep city rides,
+            Based at 15 Velampalayam, Tiruppur, YnD Travels serves doorstep city rides,
             Coimbatore Airport transfers, and intercity journeys across Tamil Nadu, Kerala, and
             Karnataka. Click any route below to prefill your booking enquiry.
           </p>

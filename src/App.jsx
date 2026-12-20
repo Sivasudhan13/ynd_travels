@@ -21,9 +21,9 @@ import { SEO_PAGES } from './data/seoPages';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const DEFAULT_TITLE = 'Ynd Travels Tiruppur | Local, Airport & Outstation Taxi Service';
+const DEFAULT_TITLE = 'YnD Travels Tiruppur | Local, Airport & Outstation Taxi Service';
 const DEFAULT_DESC =
-  'Book reliable local, Coimbatore Airport, and outstation taxis with Ynd Travels in Tiruppur, Tamil Nadu. Clean Sedans, SUVs, MUVs & Tempo Travellers. Call +91 98439 96354.';
+  'Book reliable local, Coimbatore Airport, and outstation taxis with YnD Travels in Tiruppur, Tamil Nadu. Clean Sedans, SUVs, MUVs & Tempo Travellers. Call +91 98439 96354.';
 
 export default function App() {
   const [bookingPrefill, setBookingPrefill] = useState(null);
