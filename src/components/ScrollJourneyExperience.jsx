@@ -41,14 +41,14 @@ export default function ScrollJourneyExperience() {
           <div className="space-y-2">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#B69A68]/50 bg-white px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#173D59]">
               <Compass className="h-3.5 w-3.5 text-[#B69A68]" />
-              The YND Journey
+              The Ynd Journey
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold text-[#173D59]">
               EXPERIENCE THE <span className="text-[#B69A68]">JOURNEY.</span>
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-[#17191C]/70 max-w-md">
-            Every mile crafted for comfort, scenic beauty, and unforgettable memories with YND Tours
+            Every mile crafted for comfort, scenic beauty, and unforgettable memories with Ynd Tours
             and Travels.
           </p>
         </div>

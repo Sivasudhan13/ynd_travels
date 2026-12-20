@@ -26,7 +26,7 @@ export default function SeoLandingPage({ page, onBackHome, onBookRoute }) {
         <div className="rounded-3xl border border-[#B69A68]/40 bg-white p-7 sm:p-11 shadow-[0_20px_60px_rgba(23,61,89,0.1)] space-y-6">
           <span className="inline-flex items-center gap-2 rounded-full border border-[#B69A68]/50 bg-[#F5F0E3] px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[#173D59]">
             <MapPin className="h-3.5 w-3.5 text-[#B69A68]" />
-            YnD Travels • Tiruppur, Tamil Nadu
+            Ynd Travels • Tiruppur, Tamil Nadu
           </span>
 
           <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#173D59] leading-[1.08]">

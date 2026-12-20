@@ -1,5 +1,5 @@
 /**
- * YND Tours and Travels — Verified Business Configuration & Content Data
+ * Ynd Tours and Travels — Verified Business Configuration & Content Data
  *
  * IMPORTANT: Replace placeholder values marked with [PLACEHOLDER]
  * with verified business details before production deployment.
@@ -7,13 +7,13 @@
  */
 
 export const BUSINESS_INFO = {
-  brandName: 'YND Tours and Travels',
-  shortName: 'YND',
+  brandName: 'Ynd Tours and Travels',
+  shortName: 'Ynd',
   heroHeadline: 'Discover The World, One Journey At A Time.',
   heroSubheading: 'Your Journey. Our Passion. Unforgettable Memories.',
   aboutHeadline: "More Than Just Travel. It's an Experience.",
   description:
-    'YND Tours and Travels is dedicated to comfortable journeys, memorable experiences, and reliable travel arrangements for every mile.',
+    'Ynd Tours and Travels is dedicated to comfortable journeys, memorable experiences, and reliable travel arrangements for every mile.',
   // Verified business contact details:
   phoneDisplay: '+91 98439 96354',
   phoneHref: 'tel:+919843996354',

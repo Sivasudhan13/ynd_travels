@@ -41,7 +41,7 @@ export default function Navbar() {
           href="#home"
           onClick={(e) => handleNavClick(e, '#home')}
           className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B69A68] rounded-lg"
-          aria-label="YND Tours and Travels Home"
+          aria-label="Ynd Tours and Travels Home"
         >
           <YndLogo variant="dark" showSubtitle={false} />
         </a>

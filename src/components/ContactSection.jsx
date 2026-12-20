@@ -17,7 +17,7 @@ export default function ContactSection() {
       return;
     }
 
-    const subject = encodeURIComponent(`Enquiry from ${contactForm.name.trim()} — YND Tours and Travels`);
+    const subject = encodeURIComponent(`Enquiry from ${contactForm.name.trim()} — Ynd Tours and Travels`);
     const body = encodeURIComponent(
       `Name: ${contactForm.name.trim()}\nEmail: ${contactForm.email.trim() || 'Not provided'}\n\nMessage:\n${contactForm.message.trim()}`
     );

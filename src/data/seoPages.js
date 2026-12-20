@@ -1,5 +1,5 @@
 /**
- * 60 Dedicated SEO Landing Pages for YnD Travels (https://www.yndtours.in)
+ * 60 Dedicated SEO Landing Pages for Ynd Travels (https://www.yndtours.in)
  * Every URL listed in public/sitemap.xml resolves to a unique, conversion-ready page.
  */
 
@@ -7,12 +7,12 @@ const CORE_PAGES = [
   {
     slug: '/tiruppur-taxi-service',
     navLabel: 'Tiruppur Local Taxi',
-    title: 'Travels & Taxi Service in Tiruppur | 24 Hour Cab Booking | YnD Travels',
+    title: 'Travels & Taxi Service in Tiruppur | 24 Hour Cab Booking | Ynd Travels',
     description:
-      'Book reliable 24-hour local taxi, cab service, and doorstep car rental in Tiruppur with YnD Travels. Clean AC Sedans, SUVs & Tempo Travellers. Call +91 98439 96354.',
+      'Book reliable 24-hour local taxi, cab service, and doorstep car rental in Tiruppur with Ynd Travels. Clean AC Sedans, SUVs & Tempo Travellers. Call +91 98439 96354.',
     h1: 'Trusted Taxi Service & Travels in Tiruppur',
     intro:
-      'Based at 15 Velampalayam, Tiruppur, YnD Travels provides 24-hour doorstep cab booking, local city rides, railway station pickups, and private car rentals across Kumaran Road, Avinashi Road, Kangayam Road, and Palladam Road.',
+      'Based at 15 Velampalayam, Tiruppur, Ynd Travels provides 24-hour doorstep cab booking, local city rides, railway station pickups, and private car rentals across Kumaran Road, Avinashi Road, Kangayam Road, and Palladam Road.',
     highlights: [
       '24/7 doorstep taxi pickup across Tiruppur',
       'Clean AC & non-AC Sedans, SUVs, and MUVs',
@@ -29,7 +29,7 @@ const CORE_PAGES = [
   {
     slug: '/tiruppur-to-coimbatore-airport-taxi',
     navLabel: 'Coimbatore Airport Taxi',
-    title: 'Tiruppur to Coimbatore Airport Taxi & Cab Booking | YnD Travels',
+    title: 'Tiruppur to Coimbatore Airport Taxi & Cab Booking | Ynd Travels',
     description:
       'Punctual 24-hour Tiruppur to Coimbatore Airport (CJB) taxi pickup and drop service. Early-morning flight cabs with spacious luggage boot. Call +91 98439 96354.',
     h1: 'Tiruppur to Coimbatore Airport Taxi Service',
@@ -51,12 +51,12 @@ const CORE_PAGES = [
   {
     slug: '/outstation-taxi-tiruppur',
     navLabel: 'Outstation Taxi',
-    title: 'Outstation Taxi & Intercity Cab Booking in Tiruppur | YnD Travels',
+    title: 'Outstation Taxi & Intercity Cab Booking in Tiruppur | Ynd Travels',
     description:
       'Book affordable one-way and round-trip outstation taxis from Tiruppur across Tamil Nadu, Kerala, and Karnataka. Experienced highway drivers & AC cabs.',
     h1: 'Outstation & Long-Distance Taxi Service from Tiruppur',
     intro:
-      'Plan stress-free intercity trips, weekend getaways, and multi-city tours from Tiruppur with YnD Travels. Choose one-way drops or round-trip packages with experienced highway chauffeurs.',
+      'Plan stress-free intercity trips, weekend getaways, and multi-city tours from Tiruppur with Ynd Travels. Choose one-way drops or round-trip packages with experienced highway chauffeurs.',
     highlights: [
       'One-way & round-trip outstation cab options',
       'AC Sedans, 7-seater SUVs & Tempo Travellers',
@@ -73,7 +73,7 @@ const CORE_PAGES = [
   {
     slug: '/tiruppur-to-ooty-taxi',
     navLabel: 'Tiruppur to Ooty Cab',
-    title: 'Tiruppur to Ooty, Coonoor & Kotagiri Taxi Booking | YnD Travels',
+    title: 'Tiruppur to Ooty, Coonoor & Kotagiri Taxi Booking | Ynd Travels',
     description:
       'Book Tiruppur to Ooty, Coonoor, and Kotagiri round-trip or one-way tourist taxis. Safe hill-station drivers and comfortable family SUVs & Sedans.',
     h1: 'Tiruppur to Ooty, Coonoor & Valparai Hill Station Cabs',
@@ -95,7 +95,7 @@ const CORE_PAGES = [
   {
     slug: '/tiruppur-to-munnar-kodaikanal-taxi',
     navLabel: 'Munnar & Kodaikanal',
-    title: 'Tiruppur to Munnar, Kodaikanal & Wayanad Taxi | YnD Travels',
+    title: 'Tiruppur to Munnar, Kodaikanal & Wayanad Taxi | Ynd Travels',
     description:
       'Book family and honeymoon cabs from Tiruppur to Munnar, Kodaikanal, and Wayanad. Clean AC vehicles and experienced tourist drivers. Call +91 98439 96354.',
     h1: 'Tiruppur to Munnar, Kodaikanal & Wayanad Tourist Cabs',
@@ -117,9 +117,9 @@ const CORE_PAGES = [
   {
     slug: '/tiruppur-to-chennai-bangalore-taxi',
     navLabel: 'Chennai & Bangalore',
-    title: 'Tiruppur to Chennai, Bangalore & Mysore Taxi | YnD Travels',
+    title: 'Tiruppur to Chennai, Bangalore & Mysore Taxi | Ynd Travels',
     description:
-      'Book one-way or round-trip cabs from Tiruppur to Chennai, Bangalore, Mysore, and Hyderabad. Reliable intercity highway travel with YnD Travels.',
+      'Book one-way or round-trip cabs from Tiruppur to Chennai, Bangalore, Mysore, and Hyderabad. Reliable intercity highway travel with Ynd Travels.',
     h1: 'Tiruppur to Chennai, Bangalore & Mysore Intercity Cabs',
     intro:
       'Dependable long-distance highway transfers connecting Tiruppur, Erode, and Coimbatore with Chennai, Bengaluru, Mysore, Pondicherry, and Hyderabad.',
@@ -161,7 +161,7 @@ const CORE_PAGES = [
   {
     slug: '/fleet-rental-tiruppur',
     navLabel: 'Fleet & Car Rental',
-    title: 'Sedan, SUV, MUV & Tempo Traveller Rental in Tiruppur | YnD Travels',
+    title: 'Sedan, SUV, MUV & Tempo Traveller Rental in Tiruppur | Ynd Travels',
     description:
       'Hire 4-seater Sedans, 7-seater SUVs/MUVs, and Tempo Travellers with driver in Tiruppur for local, corporate, wedding, and outstation travel.',
     h1: 'Car, SUV & Tempo Traveller Rental With Driver in Tiruppur',
@@ -183,7 +183,7 @@ const CORE_PAGES = [
   {
     slug: '/corporate-wedding-taxi-tiruppur',
     navLabel: 'Corporate & Events',
-    title: 'Corporate Cab, Factory Visitor & Wedding Car Rental in Tiruppur | YnD Travels',
+    title: 'Corporate Cab, Factory Visitor & Wedding Car Rental in Tiruppur | Ynd Travels',
     description:
       'Executive corporate travel, garment buyer airport pickups, conference transport, and wedding guest cab services in Tiruppur. Call +91 98439 96354.',
     h1: 'Corporate, Industrial Visitor & Wedding Guest Transport in Tiruppur',
@@ -205,7 +205,7 @@ const CORE_PAGES = [
   {
     slug: '/family-tour-packages-tiruppur',
     navLabel: 'Family Holidays',
-    title: 'Family Holiday, Weekend Getaway & Tourist Taxi in Tiruppur | YnD Travels',
+    title: 'Family Holiday, Weekend Getaway & Tourist Taxi in Tiruppur | Ynd Travels',
     description:
       'Safe, comfortable family vacation cabs, weekend getaways, and custom Tamil Nadu & Kerala sightseeing tours from Tiruppur.',
     h1: 'Family Vacation & Weekend Getaway Taxis from Tiruppur',
@@ -215,7 +215,7 @@ const CORE_PAGES = [
       'Safe, family-first & women-traveller friendly service',
       'Custom multi-destination sightseeing itineraries',
       'Ample luggage room for family vacations',
-      'Direct WhatsApp coordination with YnD Travels',
+      'Direct WhatsApp coordination with Ynd Travels',
     ],
     relatedKeywords: [
       'Weekend family travel from Tiruppur',
@@ -227,7 +227,7 @@ const CORE_PAGES = [
   {
     slug: '/coimbatore-erode-taxi-service',
     navLabel: 'Coimbatore & Erode',
-    title: 'Coimbatore & Erode Outstation Taxi Service | YnD Travels',
+    title: 'Coimbatore & Erode Outstation Taxi Service | Ynd Travels',
     description:
       'Book reliable local and outstation taxis connecting Coimbatore, Erode, Avinashi, Palladam, and Tiruppur to Ooty, Munnar, Chennai, and Bangalore.',
     h1: 'Coimbatore, Erode, Avinashi & Palladam Taxi Connections',
@@ -249,12 +249,12 @@ const CORE_PAGES = [
   {
     slug: '/taxi-fare-booking-guide-tiruppur',
     navLabel: 'Fare & Booking Guide',
-    title: 'Tiruppur Taxi Fare Policy & Direct WhatsApp Booking Guide | YnD Travels',
+    title: 'Tiruppur Taxi Fare Policy & Direct WhatsApp Booking Guide | Ynd Travels',
     description:
-      'Understand outstation taxi fares, waiting time, tolls, parking, and inter-state permits in Tiruppur. Book directly with YnD Travels on WhatsApp.',
+      'Understand outstation taxi fares, waiting time, tolls, parking, and inter-state permits in Tiruppur. Book directly with Ynd Travels on WhatsApp.',
     h1: 'Transparent Taxi Fare Policy & Direct Booking Guide',
     intro:
-      'No hidden surprises. Learn how local, airport, and outstation fares are calculated at YnD Travels and book directly with zero broker commissions.',
+      'No hidden surprises. Learn how local, airport, and outstation fares are calculated at Ynd Travels and book directly with zero broker commissions.',
     highlights: [
       'Fares depend on distance, vehicle class & waiting time',
       'Highway tolls, parking & permits clarified upfront',
@@ -274,10 +274,10 @@ function buildRoutePage(slug, from, to, regionNote) {
   return {
     slug,
     navLabel: `${from} to ${to}`,
-    title: `${from} to ${to} Taxi & Cab Booking | One-Way & Round Trip | YnD Travels`,
-    description: `Book reliable ${from} to ${to} taxi service with YnD Travels. Clean AC Sedans, SUVs & Tempo Travellers for family, business & outstation travel. Call +91 98439 96354.`,
+    title: `${from} to ${to} Taxi & Cab Booking | One-Way & Round Trip | Ynd Travels`,
+    description: `Book reliable ${from} to ${to} taxi service with Ynd Travels. Clean AC Sedans, SUVs & Tempo Travellers for family, business & outstation travel. Call +91 98439 96354.`,
     h1: `${from} to ${to} Taxi & Outstation Cab Service`,
-    intro: `Travel comfortably from ${from} to ${to} (${regionNote}) with YnD Travels. Choose one-way drops or flexible round-trip packages with experienced drivers and transparent distance-based fares.`,
+    intro: `Travel comfortably from ${from} to ${to} (${regionNote}) with Ynd Travels. Choose one-way drops or flexible round-trip packages with experienced drivers and transparent distance-based fares.`,
     highlights: [
       `Direct doorstep pickup in ${from} to ${to}`,
       'Available in Sedan, SUV, MUV & Tempo Traveller classes',
@@ -340,7 +340,7 @@ const NICHE_PAGES = [
   {
     slug: '/tiruppur-railway-station-taxi',
     navLabel: 'Tiruppur Railway Taxi',
-    title: 'Tiruppur Railway Station & Bus Stand Pickup Taxi | YnD Travels',
+    title: 'Tiruppur Railway Station & Bus Stand Pickup Taxi | Ynd Travels',
     description:
       '24-hour Tiruppur Railway Station & Bus Stand pickup and drop taxi service. Clean AC Sedans & SUVs waiting at your arrival time. Call +91 98439 96354.',
     h1: 'Tiruppur Railway Station & Bus Stand Taxi Pickups',
@@ -362,7 +362,7 @@ const NICHE_PAGES = [
   {
     slug: '/sedan-cab-rental-tiruppur',
     navLabel: 'Sedan Cab Rental',
-    title: 'Sedan Car Rental With Driver in Tiruppur (4–5 Seater) | YnD Travels',
+    title: 'Sedan Car Rental With Driver in Tiruppur (4–5 Seater) | Ynd Travels',
     description:
       'Book comfortable 4–5 seater AC Sedan taxis in Tiruppur for local commutes, Coimbatore Airport drops, and outstation family trips.',
     h1: '4–5 Seater AC Sedan Rental in Tiruppur',
@@ -384,7 +384,7 @@ const NICHE_PAGES = [
   {
     slug: '/suv-car-rental-tiruppur',
     navLabel: 'SUV Car Rental',
-    title: 'SUV Car Rental With Driver in Tiruppur (6–7 Seater) | YnD Travels',
+    title: 'SUV Car Rental With Driver in Tiruppur (6–7 Seater) | Ynd Travels',
     description:
       'Book spacious 6–7 seater family SUVs in Tiruppur for Ooty, Munnar, Kodaikanal, corporate visits, and long-distance highway tours.',
     h1: '6–7 Seater Family SUV Rental in Tiruppur',
@@ -406,7 +406,7 @@ const NICHE_PAGES = [
   {
     slug: '/muv-family-car-tiruppur',
     navLabel: 'MUV Family Car',
-    title: 'MUV & Multi-Seater Family Car Rental in Tiruppur | YnD Travels',
+    title: 'MUV & Multi-Seater Family Car Rental in Tiruppur | Ynd Travels',
     description:
       'Rent spacious MUVs with driver in Tiruppur for extended family trips, temple tours, and airport group transfers.',
     h1: 'Spacious MUV Family Car Rental in Tiruppur',
@@ -428,7 +428,7 @@ const NICHE_PAGES = [
   {
     slug: '/tempo-traveller-rental-tiruppur',
     navLabel: 'Tempo Traveller',
-    title: 'Tempo Traveller & Tourist Van Rental in Tiruppur | YnD Travels',
+    title: 'Tempo Traveller & Tourist Van Rental in Tiruppur | Ynd Travels',
     description:
       'Book high-roof Tempo Travellers and tourist vans with driver in Tiruppur for group tours, corporate offsites, school trips, and wedding guest travel.',
     h1: 'Tempo Traveller & Group Van Rental in Tiruppur',
@@ -450,7 +450,7 @@ const NICHE_PAGES = [
   {
     slug: '/wedding-car-rental-tiruppur',
     navLabel: 'Wedding Car Rental',
-    title: 'Wedding Car & Marriage Guest Transportation in Tiruppur | YnD Travels',
+    title: 'Wedding Car & Marriage Guest Transportation in Tiruppur | Ynd Travels',
     description:
       'Book coordinated wedding cars, executive sedans, and guest vans in Tiruppur for marriage functions, receptions, and airport guest pickups.',
     h1: 'Wedding & Marriage Function Guest Cab Service in Tiruppur',
@@ -472,7 +472,7 @@ const NICHE_PAGES = [
   {
     slug: '/one-way-drop-taxi-tiruppur',
     navLabel: 'One-Way Drop Taxi',
-    title: 'One-Way Drop Taxi Service from Tiruppur | Intercity Cabs | YnD Travels',
+    title: 'One-Way Drop Taxi Service from Tiruppur | Intercity Cabs | Ynd Travels',
     description:
       'Book affordable one-way outstation drop taxis from Tiruppur to Coimbatore Airport, Chennai, Bangalore, Erode, Salem, Trichy, and Kochi.',
     h1: 'One-Way Intercity Drop Taxi from Tiruppur',
@@ -494,12 +494,12 @@ const NICHE_PAGES = [
   {
     slug: '/24-hour-taxi-service-tiruppur',
     navLabel: '24/7 Taxi Tiruppur',
-    title: '24 Hour Taxi & Emergency Cab Service in Tiruppur | YnD Travels',
+    title: '24 Hour Taxi & Emergency Cab Service in Tiruppur | Ynd Travels',
     description:
       'Need a reliable 24-hour taxi in Tiruppur for early-morning airport drops, late-night railway pickups, or urgent outstation travel? Call +91 98439 96354.',
     h1: '24-Hour Reliable Taxi Service in Tiruppur',
     intro:
-      'Day or night, YnD Travels coordinates safe, punctual pickups across Tiruppur for early-morning flights, late-night arrivals, and family travel.',
+      'Day or night, Ynd Travels coordinates safe, punctual pickups across Tiruppur for early-morning flights, late-night arrivals, and family travel.',
     highlights: [
       'Round-the-clock advance & immediate enquiries',
       'Safe taxi service for families & women travellers',

@@ -42,10 +42,10 @@ export default function WhyChooseSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="max-w-3xl space-y-3 mb-14">
           <span className="inline-block rounded-full border border-[#B69A68]/50 bg-[#F5F0E3] px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#173D59]">
-            Why Travel With YND?
+            Why Travel With Ynd?
           </span>
           <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#173D59]">
-            THE <span className="text-[#B69A68]">YND STANDARD</span> ON EVERY MILE.
+            THE <span className="text-[#B69A68]">Ynd STANDARD</span> ON EVERY MILE.
           </h2>
           <p className="text-sm sm:text-base text-[#17191C]/70 leading-relaxed">
             Built around passenger peace of mind, punctual coordination, and attentive hospitality.

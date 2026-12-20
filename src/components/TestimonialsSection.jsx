@@ -69,7 +69,7 @@ export default function TestimonialsSection() {
               Verified Traveller Stories Coming Soon
             </h3>
             <p className="mt-2.5 mx-auto max-w-xl text-sm text-[#17191C]/70 leading-relaxed">
-              We publish only genuine guest feedback from completed YND Tours and Travels journeys.
+              We publish only genuine guest feedback from completed Ynd Tours and Travels journeys.
               Travelled with us recently? Share your experience via our contact form below.
             </p>
           </div>

@@ -12,7 +12,7 @@ export default function FloatingWhatsApp() {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat on WhatsApp with YND Tours and Travels"
+      aria-label="Chat on WhatsApp with Ynd Tours and Travels"
       className="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full border border-[#B69A68] bg-[#173D59] px-4 py-3 text-xs sm:text-sm font-semibold text-white shadow-[0_12px_30px_rgba(23,25,28,0.4)] transition-transform hover:scale-105 hover:bg-[#1f4f73]"
     >
       <MessageCircle className="h-5 w-5 text-[#B69A68]" />

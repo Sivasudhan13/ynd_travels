@@ -38,7 +38,7 @@ export default function YndLogo({ variant = 'light', showSubtitle = true, classN
             isLightText ? 'text-white' : 'text-[#173D59]'
           }`}
         >
-          YND <span className="text-[#B69A68]">TOURS &amp; TRAVELS</span>
+          Ynd <span className="text-[#B69A68]">TOURS &amp; TRAVELS</span>
         </span>
         {showSubtitle && (
           <span
