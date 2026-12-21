@@ -34,9 +34,28 @@ export default function ContactSection() {
                   <Phone className="h-5 w-5" />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-[11px] uppercase tracking-wider text-[#F5F0E3]/60">Phone</p>
+                  <p className="text-[11px] uppercase tracking-wider text-[#F5F0E3]/60">
+                    Booking &amp; Support
+                  </p>
                   <p className="text-sm font-semibold text-white truncate">
                     {BUSINESS_INFO.phoneDisplay}
+                  </p>
+                </div>
+              </a>
+
+              <a
+                href={BUSINESS_INFO.secondaryPhoneHref}
+                className="flex items-center gap-3.5 rounded-2xl border border-[#B69A68]/35 bg-[#17191C]/35 p-4 transition-colors hover:border-[#B69A68]"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#B69A68]/20 text-[#B69A68]">
+                  <Phone className="h-5 w-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-[11px] uppercase tracking-wider text-[#F5F0E3]/60">
+                    Support Line 2
+                  </p>
+                  <p className="text-sm font-semibold text-white truncate">
+                    {BUSINESS_INFO.secondaryPhoneDisplay}
                   </p>
                 </div>
               </a>
@@ -47,14 +66,16 @@ export default function ContactSection() {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-3.5 rounded-2xl border border-[#B69A68]/35 bg-[#17191C]/35 p-4 transition-colors hover:border-[#B69A68]"
+                className="sm:col-span-2 lg:col-span-1 xl:col-span-2 flex items-center gap-3.5 rounded-2xl border border-[#B69A68]/35 bg-[#17191C]/35 p-4 transition-colors hover:border-[#B69A68]"
               >
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#B69A68]/20 text-[#B69A68]">
                   <MessageCircle className="h-5 w-5" />
                 </span>
                 <div className="min-w-0">
                   <p className="text-[11px] uppercase tracking-wider text-[#F5F0E3]/60">WhatsApp</p>
-                  <p className="text-sm font-semibold text-white">Chat Directly</p>
+                  <p className="text-sm font-semibold text-white">
+                    Chat Directly ({BUSINESS_INFO.phoneDisplay})
+                  </p>
                 </div>
               </a>
             </div>
@@ -130,8 +151,8 @@ export default function ContactSection() {
             </div>
             <div className="flex-1 overflow-hidden rounded-2xl min-h-[300px] sm:min-h-[380px] w-full bg-[#0f293c]">
               <iframe
-                title="YnD Travels — 89/4f, Valluvan Thottam, Nehru Street, 15 Velampalayam, Tirupur - 641652"
-                src="https://maps.google.com/maps?q=89%2F4f%2C%20Valluvan%20Thottam%2C%20Nehru%20Street%2C%2015%20Velampalayam%2C%20Tirupur%20-%20641652&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                title="YnD Travels — 15 Velampalayam, Tiruppur (11.1318102, 77.2967224)"
+                src="https://maps.google.com/maps?q=11.1318102,77.2967224&t=&z=17&ie=UTF8&iwloc=&output=embed"
                 className="h-full w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

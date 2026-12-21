@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { label: 'Destinations', href: '#destinations' },
   { label: 'Customer Support', href: '#customer-support' },
   { label: 'Booking', href: '#booking' },
+  { label: 'About', href: '#about' },
 ];
 
 export default function Navbar() {

@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import AgentRelaySection from './components/AgentRelaySection';
+import AboutSection from './components/AboutSection';
 import ScrollJourneyExperience from './components/ScrollJourneyExperience';
 import InteriorComfortSection from './components/InteriorComfortSection';
 import FleetSection from './components/FleetSection';
@@ -120,6 +121,7 @@ export default function App() {
         <BookingSection prefill={bookingPrefill} />
         <CustomerSupportSection />
         <ContactSection />
+        <AboutSection />
         <SunsetEndingSection />
       </main>
       <Footer />

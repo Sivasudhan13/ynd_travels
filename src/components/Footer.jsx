@@ -112,7 +112,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="hover:text-[#173D59] underline underline-offset-2"
             >
-              Privacy Policy
+              YnD Tours &amp; Travels — Privacy &amp; Policy
             </a>
             <a
               href={BUSINESS_INFO.termsConditionsUrl}

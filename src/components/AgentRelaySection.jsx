@@ -135,7 +135,7 @@ export default function AgentRelaySection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 space-y-12">
         <div className="relay-flow-reveal max-w-3xl space-y-2.5">
           <span className="inline-block rounded-full border border-[#B69A68]/50 bg-[#F5F0E3] px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#173D59]">
-            YnD Travel Assurance Relay
+            <span className="normal-case">YnD</span> Travel Assurance Relay
           </span>
           <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-[#173D59]">
             BUILT FOR <span className="text-[#B69A68]">SAFETY, CLARITY</span> &amp; TRUST.

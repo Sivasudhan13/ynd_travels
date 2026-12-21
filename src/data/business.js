@@ -7,22 +7,26 @@
  */
 
 export const BUSINESS_INFO = {
-  brandName: 'YnD Tours and Travels',
+  brandName: 'YnD Tours & Travels',
   shortName: 'YnD',
-  heroHeadline: 'Discover The World, One Journey At A Time.',
-  heroSubheading: 'Your Journey. Our Passion. Unforgettable Memories.',
+  heroHeadline: 'TRAVEL WITH COMFORT. ARRIVE WITH MEMORIES.',
+  heroSubheading:
+    'Reliable local, Coimbatore Airport, and outstation cab service from Tiruppur across Tamil Nadu, Karnataka & Kerala.',
   aboutHeadline: "More Than Just Travel. It's an Experience.",
   description:
-    'YnD Tours and Travels is dedicated to comfortable journeys, memorable experiences, and reliable travel arrangements for every mile.',
+    'YnD Tours & Travels is dedicated to comfortable journeys, memorable experiences, and reliable travel arrangements for every mile.',
   // Verified business contact details:
   phoneDisplay: '+91 98439 96354',
   phoneHref: 'tel:+919843996354',
+  secondaryPhoneDisplay: '+91 91598 31446',
+  secondaryPhoneHref: 'tel:+919159831446',
   whatsappNumber: '919843996354',
+  secondaryWhatsappNumber: '919159831446',
   email: 'contact@yndtravels.com',
   address: '89/4f, Valluvan Thottam, Nehru Street, 15 Velampalayam, Tirupur - 641652',
   serviceArea: 'Tiruppur, Coimbatore, Erode & Tamil Nadu',
   googleMapsUrl:
-    'https://maps.google.com/?q=89/4f,+Valluvan+Thottam,+Nehru+Street,+15+Velampalayam,+Tirupur+-+641652',
+    "https://www.google.com/maps/place/11%C2%B007'54.5%22N+77%C2%B017'48.2%22E/@11.1318102,77.2941475,17z/data=!3m1!4b1!4m4!3m3!8m2!3d11.1318102!4d77.2967224?hl=en&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
   privacyPolicyUrl: 'https://sites.google.com/view/privacypolicys-ynd/home',
   termsConditionsUrl: 'https://sites.google.com/view/termsconditions-ynd/home',
   socialLinks: [
