@@ -9,7 +9,7 @@
 export const BUSINESS_INFO = {
   brandName: 'YnD Tours & Travels',
   shortName: 'YnD',
-  heroHeadline: 'TRAVEL WITH COMFORT. ARRIVE WITH MEMORIES.',
+  heroHeadline: 'Where Journeys, Become Stories.',
   heroSubheading:
     'Reliable local, Coimbatore Airport, and outstation cab service from Tiruppur across Tamil Nadu, Karnataka & Kerala.',
   aboutHeadline: "More Than Just Travel. It's an Experience.",

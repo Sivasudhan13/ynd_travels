@@ -101,11 +101,11 @@ export default function HeroSection() {
 
         <div ref={titleRef} className="space-y-3">
           <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#173D59] leading-[1.05]">
-            YOUR JOURNEY, <span className="text-[#B69A68]">OUR PRIORITY.</span>
+            WHERE JOURNEYS, <span className="text-[#B69A68]">BECOME STORIES.</span>
           </h1>
           <p className="mx-auto max-w-2xl text-sm sm:text-base text-[#17191C]/70 font-medium">
-            Don&apos;t just visit our website — experience the journey from highway horizons to
-            refined cabin comfort.
+            Reliable local, Coimbatore Airport, and outstation cab service from Tiruppur across
+            Tamil Nadu, Karnataka &amp; Kerala.
           </p>
         </div>
       </div>
